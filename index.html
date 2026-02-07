@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>AI Study Planner for Engineering Students</h1>
+
+<h3>Student Details</h3>
+<input type="text" id="name" placeholder="Name">
+<input type="text" id="college" placeholder="College">
+
+<h3>Subjects</h3>
+<input type="text" id="subject1" placeholder="Subject Name">
+<input type="number" id="credits1" placeholder="Credits">
+<label>Confidence (1–5)</label>
+<input type="range" id="confidence1" min="1" max="5">
+
+<h3>Study Time</h3>
+<input type="number" id="weekday" placeholder="Weekday hours">
+<input type="number" id="weekend" placeholder="Weekend hours">
+
+<button onclick="generatePlan()">Generate Study Plan</button>
+
+<div id="output"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
